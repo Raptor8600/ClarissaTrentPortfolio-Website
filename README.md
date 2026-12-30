@@ -1,6 +1,6 @@
 # Clarissa Trent — Philanthropic Studies & Institutional Advancement Portfolio
 
-An executive portfolio and resume site for **Clarissa Trent (they/them)**, M.A. Candidate at the **Indiana University Lilly Family School of Philanthropy** and University of Tennessee, Knoxville alumna.
+A portfolio and resume site for **Clarissa Trent (they/them)**, M.A. Candidate at the **Indiana University Lilly Family School of Philanthropy** and University of Tennessee, Knoxville alumna.
 
 Designed specifically for roles in **Major Gifts, Planned Giving, Membership Management, and Institutional Advancement** across higher education, cultural institutions, and community foundations.
 
@@ -23,53 +23,34 @@ Designed specifically for roles in **Major Gifts, Planned Giving, Membership Man
 ---
 
 ## 💼 Advancement Experience Highlights
-- **The Indianapolis Public Library Foundation** (Graduate Assistant, Aug 2026 – Present)
-- **Lyric Opera of Chicago** (Planned Giving Intern, Jun 2026 – Aug 2026): Audited 600+ planned-giving members in **Tessitura**, conducted research on open probate cases, analyzed 100+ donor event attendees.
-- **Outer Cape Health Services** (Graduate Assistant, Aug 2025 – May 2026): Managed a portfolio of 30 healthcare donors; restructured and launched the new planned giving society.
-- **21st Mortgage Corporation** (Financial Counselor, Jan 2025 – Jun 2025): Managed an account base of 200+ clients with sensitive financial discussions.
-- **Knox Pride &bull; Pride Museum Project** (Development Intern, Feb 2024 – Dec 2024): Foundation prospect research and museum membership pipeline architecture.
+- **The Indianapolis Public Library Foundation** (Graduate Assistant, Aug 2026 – Dec 2026)
+- **Lyric Opera of Chicago** (Gift Planning Intern, Jun 2026 – Aug 2026): Researched 600+ planned givers and estates in **Tessitura**, prospect research on Illinois-based planned givers, assisted on an open probate case.
+- **Outer Cape Health Services** (Graduate Assistant, Aug 2025 – May 2026): Managed a portfolio of 30 donors and prospects; helped structure the new planned giving society.
+- **21st Mortgage Corporation** (Financial Counselor, Jan 2025 – Jun 2025): Managed 200+ accounts through difficult financial conversations.
+- **Knox Pride &bull; Pride Museum Project** (Development Intern, Feb 2024 – Dec 2024): Foundation prospect research and a new museum membership program structure.
 - **Smithsonian National Museum of Asian Art** (Advancement Intern, Jun 2024 – Aug 2024): Multi-channel annual fund appeals, prospect research, leadership briefings.
-- **Smithsonian Institution** (Smithsonian Affiliations Intern, Jun 2023 – Aug 2023): Published 3-part national series on Asian American adoption history; donor stewardship.
-- **McClung Museum of Natural History & Culture** (Development Intern & Advisory Board Co-Chair, Jan 2023 – Dec 2024).
+- **Smithsonian Institution** (Smithsonian Affiliations Intern, Jun 2023 – Aug 2023): Published 3-part series on transracial Asian adoption in the U.S.; donor stewardship.
+- **McClung Museum of Natural History & Culture** (Development Intern Jan – May 2023; Student Advisory Board Co-Chair Sep 2023 – Dec 2024).
 
 ---
 
-## 🌸 Delta Phi Lambda Sorority, Inc. — Chi Chapter Legacy
-- Served as **Vice President of Internal Affairs** and **Vice President of Records** (Oct 2021 – Dec 2024).
-- Successfully secured the chapter's permanent charter as the **Chi Chapter of Delta Phi Lambda** at the University of Tennessee, Knoxville through extensive chapter analytics, formal briefs, and a national convention presentation.
+## 🌸 Delta Phi Lambda Sorority, Inc. (UT Knoxville)
+- Philanthropy & Fundraising Chair (Dec 2021 – Dec 2024), VP of Internal (May 2023 – May 2024), VP of Records (May 2024 – Dec 2024).
+- Shown in the Leadership section with the convention presentation photo.
+- Presented the chapter's portfolio of achievements and history to the 23 active chapters and the national executive board.
 
 ---
 
-## 🎤 Public Speaking, Advocacy & Storytelling (Center Feature)
-- Featured center section highlighting Clarissa's capacity to command the room and connect benefactors to institutional vision.
-- Highlights:
-  - **National Convention Charter Presentation:** Formal presentation defending the Chi Chapter charter before national executive leadership (featuring `Images/Public Speaking in Dress.jpg`).
-  - **Donor Stewardship & Board Briefings:** Executive presentations and prospect briefings for foundation leadership and museum directors.
-  - **Symposium Moderation & Guest Lectures:** Coordinating and moderating speaker panels as McClung Student Advisory Board Co-Chair.
+## ✍️ Writing & Research Section (`#writing`)
+- Smithsonian Affiliations 3-part series (links to Part 1; add Parts 2 and 3 when you have the URLs).
+- Annual fund materials (Smithsonian NMAA) and the McClung "Adopt-a-Painting" appeal; samples on request.
+- The thesis is not shown yet. Add it to the Education card or this section once it is defended (expected 2027).
 
 ---
 
-## 🎓 Master's Thesis & Research Publication Section (`#thesis`)
-- A dedicated spot for Clarissa's graduate thesis at the **Lilly Family School of Philanthropy**.
-- Features an executive abstract, chapter breakdown, and dual access:
-  - **`Read Published Thesis (PDF)`**: Points directly to [`thesis.pdf`](file:///c:/Users/Rapto/.gemini/antigravity-ide/scratch/ClarissaTrentPortfolio/thesis.pdf) (or external DOI/publishing URL).
-  - **`Quick View Abstract & Findings`**: Triggers an on-page modal viewer for search committees.
-
----
-
-## 💰 Exact Donor $ Raised Placeholders
-- Designated spots marked with `<!-- [UPDATE HERE] -->` comments in `index.html`:
-  - **Hero Floating Badge:** `<div class="badge-val" id="hero-donor-dollars">$X.XM+</div>`
-  - **Impact Metrics Ribbon:** `<div class="metric-number" id="metric-donor-dollars">$X.XM+</div>`
-- When Clarissa's exact fundraising total is finalized, simply replace `$X.XM+` with the verified figure (e.g. `$2.5M+` or `$4.8M+`).
-
----
-
-## ✉️ Working Email & Contact System
-- The contact form (`#contact-form`) is fully functional:
-  - Automatically formats the inquiry (Sender Name, Organization, Role, and Message Body) and opens the visitor's default email client pre-addressed to `clarissatrent@gmail.com`.
-  - Automatically copies the full message text to the sender's clipboard as a fallback.
-  - Interactive toast notifications provide feedback.
+## ✉️ Contact
+- The Contact section lists email (`trentcl@iu.edu`), LinkedIn and the resume. The form opens the visitor's email app.
+- Update the email before the IU address expires after graduation.
 
 ---
 
@@ -78,30 +59,28 @@ Designed specifically for roles in **Major Gifts, Planned Giving, Membership Man
 ```text
 ClarissaTrentPortfolio/
 ├── index.html            # Main single-page portfolio website
-├── style.css             # Refined stylesheet with responsive design & print styles
-├── script.js             # Navigation, filter tabs, resume modal, and toast alerts
-├── ClarissaTrentResume.pdf # Official executive resume (linked across all buttons and modals)
-├── thesis.pdf            # Master's Thesis & Capstone research outline
-├── thesis.html           # Editable source for thesis abstract (compiles to thesis.pdf)
-├── Images/               # Collage hero background, professional portraits & sorority photos
+├── style.css             # Layout, typography, mobile and print styles
+├── script.js             # Menu, photo lightbox, contact form (opens email)
+├── ClarissaTrentResume.pdf # Resume (linked from every resume button)
+├── Images/               # Hero background, portraits, internship & sorority photos
 └── README.md             # Documentation & background overview
 ```
 
 ---
 
-## 📱 Mobile Responsiveness (iOS & Android)
-- Built with mobile-first CSS architecture tested on iPhone viewports (iOS Safari) and Android viewports (Chrome).
-- **iOS Zoom Prevention:** Form inputs set to 16px to prevent iOS Safari auto-zooming.
-- **Touch Targets:** Minimum 44px–48px touch targets for navigation toggles, CTA buttons, and filter pills.
-- **Inertia Scrolling:** Touch-friendly momentum scrolling inside the resume modal and galleries (`-webkit-overflow-scrolling: touch`).
-- **Responsive Stacking:** Badges, timelines, and galleries gracefully re-flow to single-column without horizontal scrollbars.
+## 🎨 Design
+- Emerald and antique-gold palette, Playfair Display (serif) headings, Plus Jakarta Sans body text.
+- Hero: name-first headline over the faded photo collage (`Images/hero-banner-optimized.jpg`), with the portrait card beside it.
+- Formal finish: square corners, light shadows, serif monograms instead of emoji icons. These overrides sit in the "Refinements" block at the end of `style.css`.
+- `index.html` loads `style.css?v=…` and `script.js?v=…`. Change the date in those links whenever you edit either file, so visitors' browsers fetch the new version.
+- The contact form opens the visitor's own email app with a pre-filled message (no server needed).
 
 ---
 
 ## 🚀 How to View Locally
-Double-click [`index.html`](file:///c:/Users/Rapto/.gemini/antigravity-ide/scratch\ClarissaTrentPortfolio\index.html) in your browser.
+Open `index.html` in a browser.
 
 ---
 
 ## 📄 Official Resume File
-All download links, navigation buttons, and modal preview buttons directly reference `ClarissaTrentResume.pdf`. Whenever you have an updated version of Clarissa's resume, simply save it over `ClarissaTrentResume.pdf` in this directory.
+Every resume button links to `ClarissaTrentResume.pdf`. Whenever you have an updated version of Clarissa's resume, simply save it over `ClarissaTrentResume.pdf` in this directory, then replace the preview images `Images/resume-page-1.webp` and `resume-page-2.webp` with pictures of the new pages and update the `?v=` date on the resume links in `index.html`.

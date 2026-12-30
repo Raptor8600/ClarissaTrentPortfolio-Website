@@ -9,11 +9,20 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <title>Clarissa Trent | Philanthropic Studies &amp; Institutional Advancement</title>
   <meta name="description"
-    content="Portfolio of Clarissa Trent (they/them) — M.A. Candidate at the Lilly Family School of Philanthropy. Experienced in major gifts, planned giving, membership pipelines, and museum advancement.">
+    content="Portfolio of Clarissa Trent (they/them), M.A. candidate at the IU Lilly Family School of Philanthropy, with advancement experience in prospect research, planned giving, and donor stewardship.">
+
+  <!-- Link preview (LinkedIn, email, Slack). Once the site has a public address,
+       change og:image to the full URL, e.g. https://example.com/Images/... -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Clarissa Trent | Philanthropic Studies &amp; Institutional Advancement">
+  <meta property="og:description"
+    content="M.A. candidate, IU Lilly Family School of Philanthropy. Prospect research, planned giving, and donor stewardship at the Smithsonian, Lyric Opera of Chicago, and more.">
+  <meta property="og:image" content="Images/Professional Full Body Dress Picture.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
   <!-- Favicon -->
   <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23153e35'/><text x='50' y='68' font-family='Georgia,serif' font-size='52' fill='%23c59b27' text-anchor='middle'>CT</text></svg>">
 
   <!-- Google Fonts: Editorial Serif + Executive Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +32,7 @@
     rel="stylesheet">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2026-12-29b">
 </head>
 
 <body>
@@ -40,16 +49,14 @@
       <nav>
         <ul class="nav-links" id="nav-links">
           <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#sorority" class="nav-link">Delta Phi Lambda</a></li>
-          <li><a href="#speaking" class="nav-link">Public Speaking</a></li>
           <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#writing" class="nav-link">Writing</a></li>
           <li><a href="#education" class="nav-link">Education</a></li>
-          <li><a href="#thesis" class="nav-link">Thesis</a></li>
-          <li><a href="#initiatives" class="nav-link">Projects</a></li>
+          <li><a href="#leadership" class="nav-link">Leadership</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
           <!-- Mobile Drawer Action Buttons (Visible inside mobile drawer) -->
           <li class="nav-btn-group">
-            <a href="ClarissaTrentResume.pdf" target="_blank" class="nav-btn-resume"
+            <a href="ClarissaTrentResume.pdf?v=2026-12-29" target="_blank" class="nav-btn-resume"
               title="Open or download Clarissa's Official PDF Resume">
               <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -58,19 +65,15 @@
                 <line x1="16" y1="13" x2="8" y2="13"></line>
                 <line x1="16" y1="17" x2="8" y2="17"></line>
               </svg>
-              <span>Download Resume (PDF)</span>
+              <span>Resume (PDF)</span>
             </a>
-            <button type="button" class="nav-btn-preview js-open-resume js-preview-modal"
-              title="Quick Preview in Modal">
-              <span>Quick Preview Resume</span>
-            </button>
           </li>
         </ul>
       </nav>
 
       <!-- Navigation Resume & Action Buttons (Desktop header & Mobile toggle) -->
       <div class="nav-cta-group">
-        <a href="ClarissaTrentResume.pdf" target="_blank" class="nav-btn-resume desktop-only"
+        <a href="ClarissaTrentResume.pdf?v=2026-12-29" target="_blank" class="nav-btn-resume desktop-only"
           title="Open or download Clarissa's Official PDF Resume">
           <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -81,11 +84,6 @@
           </svg>
           <span>Resume (PDF)</span>
         </a>
-
-        <button type="button" class="nav-btn-preview desktop-only js-open-resume js-preview-modal"
-          title="Quick Preview in Modal">
-          <span>Quick View</span>
-        </button>
 
         <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
           <svg class="icon-hamburger" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -112,19 +110,18 @@
         </div>
 
         <h1 class="hero-title">
-          Advancing Philanthropy Through Ethics,<br>
-          <span class="title-italic">Research &amp; Stewardship.</span>
+          Clarissa Trent<span class="hero-pronouns-tag">(they/them)</span><br>
+          <span class="title-italic">Development &amp; Donor Relations</span>
         </h1>
 
         <div class="hero-roles">
-          Major Gifts &bull; Planned Giving &bull; Membership &bull; Institutional Advancement
+          Prospect Research &bull; Planned Giving &bull; Donor Stewardship
         </div>
 
         <p class="hero-lead">
-          Clarissa Trent <span class="hero-pronouns-tag">(they/them)</span> is an advancement specialist and Master's
-          candidate at the renowned Indiana University Lilly Family School of Philanthropy. Experienced across national
-          cultural institutions, performing arts, and community health foundations, they bridge philanthropic ethics,
-          prospect research, and relationship-centered donor stewardship.
+          M.A. candidate at the Indiana University Lilly Family School of Philanthropy, with advancement experience
+          at the Smithsonian Institution, the Lyric Opera of Chicago, Outer Cape Health Services, and The Indianapolis
+          Public Library Foundation.
         </p>
 
         <div class="hero-actions">
@@ -136,46 +133,35 @@
               <path d="m12 5 7 7-7 7"></path>
             </svg>
           </a>
-          <button type="button" class="btn btn-secondary js-open-resume js-preview-modal">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
-              <circle cx="12" cy="12" r="3"></circle>
-            </svg>
-            <span>Preview Resume</span>
-          </button>
-          <a href="ClarissaTrentResume.pdf" target="_blank" class="btn btn-gold">
+          <a href="ClarissaTrentResume.pdf?v=2026-12-29" target="_blank" class="btn btn-gold">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
               <polyline points="7 10 12 15 17 10"></polyline>
               <line x1="12" y1="15" x2="12" y2="3"></line>
             </svg>
-            <span>Download Resume</span>
+            <span>Resume (PDF)</span>
           </a>
+          <button type="button" class="btn btn-secondary js-open-resume js-preview-modal">Preview Resume</button>
         </div>
       </div>
 
       <!-- Hero Visual: Full Body Dress Portrait Card -->
       <div class="hero-right">
         <div class="hero-portrait-card">
-          <!-- Institutional Experience Badge -->
-          <div class="floating-stat-badge badge-top-left"
-            title="Advancement experience across premier cultural and academic institutions">
-            <div class="badge-icon">🏛️</div>
+          <!-- Experience Badge -->
+          <div class="floating-stat-badge badge-top-left">
             <div>
-              <div class="badge-val">4 Major</div>
-              <div class="badge-lbl">Cultural &amp; Academic Institutions</div>
+              <div class="badge-val">Smithsonian Institution</div>
+              <div class="badge-lbl">Asian Art &bull; Affiliations</div>
             </div>
           </div>
 
-          <!-- Philanthropic Capital Raised Highlight Badge -->
-          <div class="floating-stat-badge badge-bottom-right"
-            title="Philanthropic capital raised across campaigns; pacing toward $35K–$45K target">
-            <div class="badge-icon" style="background: rgba(197, 155, 39, 0.15); color: #c59b27;">💰</div>
+          <!-- Published Research Badge -->
+          <div class="floating-stat-badge badge-bottom-right">
             <div>
-              <div class="badge-val" id="hero-donor-dollars" style="color: #153e35;">&lt; $20K Raised</div>
-              <div class="badge-lbl">Targeting $35K–$45K Year-End</div>
+              <div class="badge-val">Lyric Opera of Chicago</div>
+              <div class="badge-lbl">Gift Planning</div>
             </div>
           </div>
 
@@ -185,7 +171,6 @@
             <div class="photo-overlay-caption">
               <div class="caption-meta">
                 <h3>Clarissa Trent</h3>
-                <span class="caption-pronouns">they / them / theirs</span>
               </div>
               <span class="caption-badge">M.A. Candidate &bull; Philanthropy</span>
             </div>
@@ -199,29 +184,28 @@
   <section class="impact-ribbon">
     <div class="container">
       <div class="metrics-grid">
-        <!-- Philanthropic Capital Raised: Under $20K currently, pacing toward $35K–$45K by year-end -->
-        <div class="metric-card metric-card-highlight" id="metric-donor-dollars-container">
-          <div class="metric-number" id="metric-donor-dollars">&lt; $20K</div>
+        <div class="metric-card metric-card-highlight">
+          <div class="metric-number">$40K+</div>
           <div class="metric-label">Philanthropic Capital Raised</div>
-          <div class="metric-subtext">Active campaigns &bull; Pacing toward $35K–$45K year-end</div>
+          <div class="metric-subtext">Across campaigns</div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-number">3-Part</div>
+          <div class="metric-label">Published Research Series</div>
+          <div class="metric-subtext">Smithsonian Affiliations &bull; Transracial Asian adoption</div>
         </div>
 
         <div class="metric-card">
           <div class="metric-number">600+</div>
-          <div class="metric-label">Planned Giving Donors Researched</div>
+          <div class="metric-label">Planned Givers &amp; Estates Researched</div>
           <div class="metric-subtext">Tessitura CRM &bull; Lyric Opera of Chicago</div>
         </div>
 
         <div class="metric-card">
-          <div class="metric-number">30+</div>
-          <div class="metric-label">Healthcare Donor Portfolio</div>
-          <div class="metric-subtext">Stewardship &bull; Outer Cape Health Services</div>
-        </div>
-
-        <div class="metric-card">
-          <div class="metric-number">Chi Chapter</div>
-          <div class="metric-label">Delta Phi Lambda Charter Secured</div>
-          <div class="metric-subtext">VP Internal Affairs &bull; UT Knoxville</div>
+          <div class="metric-number">30</div>
+          <div class="metric-label">Donor &amp; Prospect Portfolio</div>
+          <div class="metric-subtext">Email &amp; calls &bull; Outer Cape Health Services</div>
         </div>
       </div>
     </div>
@@ -230,43 +214,43 @@
   <!-- Section: About Clarissa Trent -->
   <section class="about-section" id="about">
     <div class="container">
-      <div class="section-tag">Biography &amp; Mission</div>
-      <h2 class="section-title">Bridging Theory, Ethics &amp; Practice</h2>
+      <div class="section-tag">Biography</div>
+      <h2 class="section-title">About Clarissa</h2>
       <p class="section-subtitle">
-        A passionate advocate for thoughtful institutional advancement, ethical fundraising, and cultural stewardship.
+        Graduate study in philanthropy, informed by advancement work in museums, the performing arts, health care, and
+        public libraries.
       </p>
 
       <div class="about-grid" style="margin-top: 3rem;">
         <div class="about-narrative">
           <p>
-            Hello, I am Clarissa Trent <strong>(they/them)</strong>. I hold a Bachelor's degree in
+            I hold a Bachelor's degree in
             <strong>Anthropology</strong> with a minor in <strong>Museum &amp; Curatorial Studies</strong> from the
-            <strong>University of Tennessee, Knoxville</strong>. During my time at UTK, I had the privilege of studying
-            a wide variety of subjects ranging from paleopathology to art law, gaining hands-on insight into material
-            culture and museum theory.
+            <strong>University of Tennessee, Knoxville</strong>. My coursework ranged from paleopathology to art law, with a
+            grounding in material culture and museum theory.
           </p>
 
           <p>
-            I am currently studying at the world-renowned <strong>Indiana University Lilly Family School of
-              Philanthropy</strong>, earning my <strong>Master of Arts in Philanthropic Studies</strong>. I am excited
-            to explore the theoretical foundations of giving, civil society, and institutional development, with a
-            focused dedication to <strong>ethics in fundraising and donor stewardship</strong>.
+            I am currently studying at the <strong>Indiana University Lilly Family School of
+              Philanthropy</strong>, earning my <strong>Master of Arts in Philanthropic Studies</strong>. My studies
+            cover giving, civil society, and institutional development, with a focus on <strong>ethics in fundraising
+            and donor stewardship</strong>.
           </p>
 
           <div class="perspective-callout">
-            <span class="perspective-tag">✦ Core Philanthropic Perspective</span>
+            <span class="perspective-tag">Perspective</span>
             <p>
-              My internships across museums, performing arts, public libraries, and healthcare have demonstrated the
-              distinct challenges and profound opportunities across the non-profit sector. I am committed to discovering
-              new, ethical ways to advance the world of institutional development.
+              Internships across museums, the performing arts, public libraries, and health care have shown me how
+              differently advancement works in each setting. I am interested in ethical, donor-centered approaches
+              that hold up across all of them.
             </p>
           </div>
 
           <p>
             Whether analyzing over 600 planned-giving members in <strong>Tessitura</strong> for the Lyric Opera of
-            Chicago, launching a new planned giving society structure for Outer Cape Health Services, or building a
-            membership pipeline for the Knox Pride Museum project, I bring diligence, analytical clarity, and authentic
-            human connection to advancement.
+            Chicago, helping structure a new planned giving society for Outer Cape Health Services, or building a
+            membership pipeline for the Knox Pride Museum project, my work combines careful research with
+            personal donor relationships.
           </p>
         </div>
 
@@ -274,7 +258,7 @@
         <div class="moves-box">
           <div class="moves-header">
             <h3>Advancement Specializations</h3>
-            <p>Core competencies honed across leading institutions:</p>
+            <p>Where my experience is concentrated:</p>
           </div>
 
           <div class="moves-steps">
@@ -282,17 +266,17 @@
               <div class="step-num">1</div>
               <div>
                 <div class="step-title">Planned Giving &amp; Estate Research</div>
-                <div class="step-desc">Tessitura database audits, open probate donor history research, and planned
-                  giving marketing brochures.</div>
+                <div class="step-desc">Tessitura record audits, open probate donor history research, and planned
+                  giving society planning.</div>
               </div>
             </div>
 
             <div class="moves-step">
               <div class="step-num">2</div>
               <div>
-                <div class="step-title">Major &amp; Mid-Level Donor Stewardship</div>
-                <div class="step-desc">Direct portfolio management, personalized check-in calls, and high-touch
-                  stewardship correspondence.</div>
+                <div class="step-title">Donor Portfolio Stewardship</div>
+                <div class="step-desc">Managing a 30-person donor and prospect portfolio through personal calls,
+                  email, and stewardship correspondence.</div>
               </div>
             </div>
 
@@ -308,154 +292,18 @@
             <div class="moves-step">
               <div class="step-num">4</div>
               <div>
-                <div class="step-title">Membership Pipeline Architecture</div>
-                <div class="step-desc">Designing tiered membership programs and cultivation events to graduate members
-                  into major gift pipelines.</div>
+                <div class="step-title">Membership Programs</div>
+                <div class="step-desc">Structuring membership programs and cultivation events that build a long-term
+                  donor pipeline.</div>
               </div>
             </div>
 
             <div class="moves-step">
               <div class="step-num">5</div>
               <div>
-                <div class="step-title">Philanthropic Ethics &amp; Analytics</div>
-                <div class="step-desc">Evaluating donor behavior patterns, event attendance impact, and ethical
-                  dimensions of intergenerational wealth transfer.</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Section: Delta Phi Lambda Sorority, Inc. -->
-  <section class="sorority-section" id="sorority">
-    <div class="container">
-      <div class="section-tag">Collegiate Leadership &amp; Chapter Legacy</div>
-      <h2 class="section-title">Delta Phi Lambda Sorority, Inc.</h2>
-      <p class="section-subtitle">
-        Securing a permanent institutional charter as Vice President of Internal Affairs &mdash; advocating for women's
-        empowerment, leadership, and community impact.
-      </p>
-
-      <div class="sorority-grid">
-        <div class="sorority-narrative">
-          <p>
-            During my time at the University of Tennessee, Knoxville, I was actively involved with <strong>Delta Phi
-              Lambda Sorority, Inc.</strong>, an organization dedicated to women's empowerment, leadership development,
-            and Asian American advocacy.
-          </p>
-
-          <p>
-            As the acting <strong>Vice President of Internal Affairs</strong> and <strong>Vice President of
-              Records</strong> (Oct 2021 &ndash; Dec 2024), I secured a legacy that went far beyond my own: <strong>our
-              chapter officially became the Chi Chapter of Delta Phi Lambda</strong>.
-          </p>
-
-          <p>
-            Achieving this charter required months of intensive work: compiling comprehensive analytics on chapter
-            performance, authoring formal briefs, coordinating between collegiate sisters and national executive
-            directors, and delivering a formal presentation at the national convention.
-          </p>
-
-          <div class="virtues-pill-group">
-            <span class="virtue-pill">Loyalty</span>
-            <span class="virtue-pill">Honesty</span>
-            <span class="virtue-pill">Respect</span>
-            <span class="virtue-pill">Dedication</span>
-            <span class="virtue-pill">Integrity</span>
-            <span class="virtue-pill">Discipline</span>
-            <span class="virtue-pill">Academic Excellence</span>
-          </div>
-
-          <p>
-            This experience managing governance, membership engagement, and community philanthropy built the foundation
-            for my career in professional development and institutional advancement.
-          </p>
-        </div>
-
-        <!-- Sorority Gallery -->
-        <div class="sorority-gallery">
-          <div class="gallery-card featured-span">
-            <img src="Images/Spring 2022 Philanthropy Delta Phi Lambda.jpg"
-              alt="Spring 2022 Philanthropy Campaign - Delta Phi Lambda">
-            <div class="gallery-caption">Spring 2022 Philanthropy &bull; Delta Phi Lambda Charitable Campaign</div>
-          </div>
-
-          <div class="gallery-card">
-            <img src="Images/Delta Phi Lambda sister group picture.jpg" alt="Delta Phi Lambda Sister Group Picture">
-            <div class="gallery-caption">Chi Chapter Charter Sisters &bull; UT Knoxville</div>
-          </div>
-
-          <div class="gallery-card">
-            <img src="Images/Delta Phi Lambda group picture hand symbol.jpg"
-              alt="Delta Phi Lambda Group Picture Hand Symbol">
-            <div class="gallery-caption">Dedicated Female Leaders &bull; Community Advocacy</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Section: Public Speaking, Advocacy & Storytelling (Center Feature) -->
-  <section class="speaking-section" id="speaking">
-    <div class="container">
-      <div class="text-center">
-        <div class="section-tag">Leadership &amp; Public Presentation</div>
-        <h2 class="section-title">Advocacy, Public Speaking &amp; Storytelling</h2>
-        <p class="section-subtitle">
-          From national convention delegations to museum board rooms &mdash; articulating chapter governance, research,
-          and institutional cases with poise and authenticity.
-        </p>
-      </div>
-
-      <div class="speaking-card-main">
-        <!-- Speaking Image Showcase -->
-        <div class="speaking-img-wrapper">
-          <img src="Images/Public Speaking in Dress.jpg"
-            alt="Clarissa Trent delivering a formal convention presentation" class="speaking-img">
-          <div class="speaking-img-overlay">
-            <span class="speaking-tag-badge">National Convention &bull; Chi Chapter Charter Defense</span>
-            <h4 class="speaking-caption-title">Clarissa Trent presenting before executive leadership and national
-              delegates at the Delta Phi Lambda Convention</h4>
-          </div>
-        </div>
-
-        <!-- Speaking Narrative & Leadership Pillars -->
-        <div class="speaking-content-panel">
-          <h3>Connecting Donors &amp; Communities Through Purpose-Driven Communication</h3>
-          <p>
-            In institutional advancement, the ability to translate organizational priorities into compelling,
-            values-aligned presentations is paramount. Whether presenting chapter analytics before national convention
-            delegates, facilitating advisory boards, or connecting one-on-one with prospective benefactors, Clarissa
-            brings composure, clear storytelling, and authentic warmth to every room.
-          </p>
-
-          <div class="speaking-highlights">
-            <div class="speaking-highlight-item">
-              <div class="speaking-icon-box">🎤</div>
-              <div class="speaking-item-text">
-                <h4>National Convention Charter Presentation</h4>
-                <p>Authored and defended the comprehensive chartering proposal before national leadership, successfully
-                  securing the permanent <strong>Chi Chapter</strong> status for Delta Phi Lambda.</p>
-              </div>
-            </div>
-
-            <div class="speaking-highlight-item">
-              <div class="speaking-icon-box">🏛️</div>
-              <div class="speaking-item-text">
-                <h4>Donor Stewardship &amp; Board Briefings</h4>
-                <p>Synthesizing prospect research, campaign analytics, and institutional progress into executive
-                  briefings for museum directors, trustees, and advisory boards.</p>
-              </div>
-            </div>
-
-            <div class="speaking-highlight-item">
-              <div class="speaking-icon-box">🤝</div>
-              <div class="speaking-item-text">
-                <h4>Symposium Moderation &amp; Guest Lectures</h4>
-                <p>As McClung Student Advisory Board Co-Chair, coordinated and moderated guest speaker forums,
-                  cross-disciplinary panel discussions, and professional workshops.</p>
+                <div class="step-title">Donor Analytics &amp; Ethics</div>
+                <div class="step-desc">Analyzing donor records and event attendance, grounded in graduate study of
+                  fundraising ethics.</div>
               </div>
             </div>
           </div>
@@ -470,8 +318,8 @@
       <div class="section-tag">Career History</div>
       <h2 class="section-title">Professional Experience</h2>
       <p class="section-subtitle">
-        Hands-on advancement, planned giving, donor stewardship, and research across major cultural, academic, and
-        philanthropic institutions.
+        Advancement, planned giving, donor stewardship, and research at cultural, health, and philanthropic
+        institutions.
       </p>
 
       <div class="timeline">
@@ -485,28 +333,17 @@
                 <div class="exp-org">The Indianapolis Public Library Foundation</div>
               </div>
               <div class="exp-duration">
-                <span class="exp-date-badge">Aug 2026 &ndash; Present</span>
+                <span class="exp-date-badge">Aug 2026 &ndash; Dec 2026</span>
                 <div class="exp-location">Indianapolis, IN &bull; On-site</div>
               </div>
             </div>
             <ul class="exp-achievements">
-              <li>Support foundation leadership in donor stewardship, campaign research, and community literacy
-                fundraising initiatives.</li>
-              <li>Collaborate on annual giving strategies and database administration to advance library branch
-                resources across Marion County.</li>
+              <li>Acquired <strong>over $40,000</strong> in unrestricted and restricted funding.</li>
+              <li>Helped secure a $1,000 grant from local community foundations for purpose-driven programming.</li>
+              <li>Helped manage and update the foundation president's <strong>150-member portfolio</strong>, assisting
+                with stewardship updates and fundraising proposals.</li>
+              <li>Oversaw a <strong>$13,000 campaign</strong> to digitize local high school yearbooks.</li>
             </ul>
-
-            <div class="exp-photo-thumb exp-photo-badge">
-              <img src="Images/The Indianapolis Public Library Foundation Badge Photo.jpg"
-                alt="Clarissa Trent Staff Identification Badge — The Indianapolis Public Library Foundation">
-              <div class="exp-photo-caption">The Indianapolis Public Library Foundation</div>
-            </div>
-            <div class="exp-tags">
-              <span class="exp-tag">Public Library Foundation</span>
-              <span class="exp-tag">Donor Research</span>
-              <span class="exp-tag">Annual Giving</span>
-              <span class="exp-tag">Community Philanthropy</span>
-            </div>
           </div>
         </div>
 
@@ -516,7 +353,7 @@
           <div class="exp-card">
             <div class="exp-header">
               <div>
-                <h3 class="exp-role">Planned Giving Intern</h3>
+                <h3 class="exp-role">Gift Planning Intern</h3>
                 <div class="exp-org">Lyric Opera of Chicago</div>
               </div>
               <div class="exp-duration">
@@ -525,34 +362,27 @@
               </div>
             </div>
             <ul class="exp-achievements">
-              <li>Conducted in-depth prospect research on <strong>over 600 planned-giving members</strong> to audit and
-                update records in <strong>Tessitura</strong>.</li>
-              <li>Assisted the development office with an <strong>open probate case</strong> by investigating and
-                documenting detailed donor contribution histories.</li>
+              <li>Researched <strong>600+ current planned givers and estates</strong> to audit and update their records
+                in <strong>Tessitura</strong>.</li>
+              <li>Conducted prospect research on Illinois-based planned givers.</li>
+              <li>Assisted on an <strong>open probate case</strong> by researching and documenting the donor's
+                contribution history.</li>
               <li>Analyzed <strong>over 100 event attendees</strong> to evaluate shifts in giving capacity, frequency,
                 and affinity following cultivation gatherings.</li>
             </ul>
 
             <div class="exp-reflection-box">
-              <span class="reflection-label">✦ Field Takeaway &amp; Operational Insight</span>
+              <span class="reflection-label">Takeaway</span>
               <p>My projects ranged from researching historical records and analyzing event data to creating
                 comprehensive donor profiles. Beyond day-to-day gift planning operations, this experience provided
-                valuable, practical insight into the legal nonprofit world &mdash; navigating probate records, bequest
-                compliance, and estate gift structures with confidence.</p>
+                practical insight into the legal side of nonprofit work, particularly probate records and how estate
+                gifts are documented.</p>
             </div>
 
             <div class="exp-photo-thumb">
-              <img src="Images/Lyric Opera Group Photo in Opera House.jpg"
+              <img loading="lazy" decoding="async" src="Images/Lyric Opera Group Photo in Opera House.jpg"
                 alt="Lyric Opera of Chicago Advancement Cohort in Opera House">
-              <div class="exp-photo-caption">Lyric Opera of Chicago &bull; Collaborating with the gift planning &amp;
-                development team in the Ardis Krainik Theatre</div>
-            </div>
-
-            <div class="exp-tags">
-              <span class="exp-tag">Tessitura CRM</span>
-              <span class="exp-tag">Planned Giving Analytics</span>
-              <span class="exp-tag">Probate Research</span>
-              <span class="exp-tag">Performing Arts Advancement</span>
+              <div class="exp-photo-caption">Lyric Opera of Chicago &bull; With the development team at the Lyric Opera House</div>
             </div>
           </div>
         </div>
@@ -568,21 +398,17 @@
               </div>
               <div class="exp-duration">
                 <span class="exp-date-badge">Aug 2025 &ndash; May 2026</span>
-                <div class="exp-location">Harwich Port, MA &bull; Remote</div>
+                <div class="exp-location">Massachusetts &bull; Remote</div>
               </div>
             </div>
             <ul class="exp-achievements">
-              <li>Managed an active portfolio of <strong>30 healthcare donors</strong> through personalized email
-                correspondence and relationship-building calls across three rural medical centers.</li>
-              <li>Updated the operational structure and calendar for the newly established <strong>planned giving
-                  society</strong> through marketing brochures, messaging schemes, and stewardship events.</li>
+              <li>Managed a portfolio of <strong>30 donors and prospects</strong> through personal email
+                correspondence and calls.</li>
+              <li>Helped build the structure and event schedule for the newly established <strong>planned giving
+                  society</strong>.</li>
+              <li>Conducted prospect research on potential and lapsed donors.</li>
+              <li>Managed social media outreach to engage younger donors and re-engage lapsed donors.</li>
             </ul>
-            <div class="exp-tags">
-              <span class="exp-tag">Healthcare Philanthropy</span>
-              <span class="exp-tag">Portfolio Management (30 Donors)</span>
-              <span class="exp-tag">Planned Giving Society Launch</span>
-              <span class="exp-tag">Stewardship Marketing</span>
-            </div>
           </div>
         </div>
 
@@ -608,12 +434,6 @@
               <li>Researched accounts using internal departmental resources and specialized databases to establish
                 meaningful contact.</li>
             </ul>
-            <div class="exp-tags">
-              <span class="exp-tag">Account Management (200+)</span>
-              <span class="exp-tag">Financial Negotiations</span>
-              <span class="exp-tag">Regulatory Compliance</span>
-              <span class="exp-tag">Problem Solving</span>
-            </div>
           </div>
         </div>
 
@@ -635,15 +455,9 @@
               <li>Identified and researched prospective foundation grants to fund the launch of the forthcoming
                 <strong>Pride Museum</strong>.
               </li>
-              <li>Created the operational architecture for a brand-new <strong>museum membership program</strong> to
-                build a sustainable, long-term donor pipeline.</li>
+              <li>Created the structure for a new <strong>museum membership program</strong> to establish a
+                long-term donor pipeline.</li>
             </ul>
-            <div class="exp-tags">
-              <span class="exp-tag">Foundation Grant Research</span>
-              <span class="exp-tag">Membership Program Architecture</span>
-              <span class="exp-tag">Community Advocacy</span>
-              <span class="exp-tag">Museum Pipeline</span>
-            </div>
           </div>
         </div>
 
@@ -666,25 +480,9 @@
                 cultivation receptions.</li>
               <li>Drafted multi-channel annual fund materials including direct mail solicitation letters, email appeals,
                 social media copy, and creative briefs.</li>
-              <li>Supported museum member and major donor stewardship efforts through event coordination and
-                personalized correspondence.</li>
-              <li>Audited exhibition catalogs for the Advancement office and built an organized inventory tracking
-                system.</li>
+              <li>Supported stewardship and cultivation through event support and drafted correspondence.</li>
+              <li>Inventoried exhibition catalogs for the Advancement office and set up a tracking system.</li>
             </ul>
-
-            <div class="exp-photo-thumb">
-              <img src="Images/D.C. Smithsonian working group photo.jpg"
-                alt="Smithsonian Advancement Group in Washington, D.C.">
-              <div class="exp-photo-caption">Smithsonian Institution &bull; Collaborating with the Advancement Working
-                Group in Washington, D.C.</div>
-            </div>
-
-            <div class="exp-tags">
-              <span class="exp-tag">Smithsonian Institution</span>
-              <span class="exp-tag">Prospect Research</span>
-              <span class="exp-tag">Annual Fund Appeals</span>
-              <span class="exp-tag">Executive Briefings</span>
-            </div>
           </div>
         </div>
 
@@ -695,7 +493,8 @@
             <div class="exp-header">
               <div>
                 <h3 class="exp-role">Smithsonian Affiliations Intern</h3>
-                <div class="exp-org">Smithsonian Institution</div>
+                <div class="exp-org">Smithsonian Institution &bull; Emerson Collective Youth Collaborative: Leadership
+                  for Change</div>
               </div>
               <div class="exp-duration">
                 <span class="exp-date-badge">Jun 2023 &ndash; Aug 2023</span>
@@ -703,6 +502,7 @@
               </div>
             </div>
             <ul class="exp-achievements">
+              <li>Competitive, donor-sponsored position to conduct and publish research.</li>
               <li>Researched, conducted oral history interviews, and published a 3-part article series on the history of
                 transracial Asian adoption in the U.S. for <a
                   href="https://affiliations.si.edu/asian-american-adoption-part-1-cold-war-babies-to-a-multi-million-dollar-industry/"
@@ -715,17 +515,9 @@
             </ul>
 
             <div class="exp-photo-thumb">
-              <img src="Images/Smithsonian Leadership for Change intern 2023 selfie.jpg"
+              <img loading="lazy" decoding="async" src="Images/Smithsonian Leadership for Change intern 2023 selfie.jpg"
                 alt="Smithsonian Affiliations & Leadership for Change in Washington, D.C.">
-              <div class="exp-photo-caption">Smithsonian Institution &bull; Cohort connection with fellow Leadership for
-                Change interns in Washington, D.C.</div>
-            </div>
-
-            <div class="exp-tags">
-              <span class="exp-tag">Smithsonian Affiliations</span>
-              <span class="exp-tag">Published Research</span>
-              <span class="exp-tag">Donor Stewardship</span>
-              <span class="exp-tag">National Outreach</span>
+              <div class="exp-photo-caption">Smithsonian Institution &bull; Leadership for Change intern, 2023</div>
             </div>
           </div>
         </div>
@@ -748,17 +540,86 @@
               <li>Served as <strong>Advancement and Development Co-Chair</strong> for the McClung Student Advisory Board
                 (Sep 2023 &ndash; Dec 2024), coordinating fundraisers, guest lectures, and professional development
                 sessions.</li>
-              <li>Planned and executed member cultivation and stewardship events; audited donor records for gift
-                accuracy; executed direct mail stewardship campaign on behalf of the museum director.</li>
+              <li>As Development Intern (Jan &ndash; May 2023), planned and executed member cultivation and
+                stewardship events, audited donor and member records for accuracy, helped create the
+                &ldquo;Adopt-a-Painting&rdquo; solicitation materials, and executed a mailed stewardship campaign on
+                behalf of the museum director.</li>
             </ul>
-            <div class="exp-tags">
-              <span class="exp-tag">Museum Development</span>
-              <span class="exp-tag">Board Leadership</span>
-              <span class="exp-tag">Direct Mail Appeals</span>
-              <span class="exp-tag">Event Planning</span>
-            </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Writing & Research -->
+  <section class="gifts-section" id="writing">
+    <div class="container">
+      <div class="text-center gifts-header-wrapper">
+        <div class="section-tag">Writing &amp; Research</div>
+        <h2 class="section-title">Published Work &amp; Writing</h2>
+        <p class="section-subtitle">
+          Research and donor-facing writing from Clarissa's internships. Appeal and stewardship samples are available
+          on request.
+        </p>
+      </div>
+
+      <div class="gifts-grid">
+        <article class="gift-card">
+          <div class="gift-top">
+            <span class="gift-amount">3-Part Series</span>
+            <span class="gift-type-badge">Published</span>
+          </div>
+          <h3 class="gift-title">The History of Transracial Asian Adoption in the U.S.</h3>
+          <p class="gift-desc">
+            A blog series for Smithsonian Affiliations built on archival research and interviews with transracial Asian
+            adoptees, written during a competitive, donor-sponsored internship.
+          </p>
+          <div class="gift-meta">
+            <div class="gift-meta-row">
+              <span class="meta-label">Publisher:</span>
+              <span class="meta-value">Smithsonian Affiliations, 2023</span>
+            </div>
+            <a class="gift-link" target="_blank" rel="noopener"
+              href="https://affiliations.si.edu/asian-american-adoption-part-1-cold-war-babies-to-a-multi-million-dollar-industry/">Read
+              Part 1 &#8599;</a>
+          </div>
+        </article>
+
+        <article class="gift-card">
+          <div class="gift-top">
+            <span class="gift-amount">Multi-Channel</span>
+            <span class="gift-type-badge">Annual Fund</span>
+          </div>
+          <h3 class="gift-title">Annual Fund Campaign Materials</h3>
+          <p class="gift-desc">
+            Drafted solicitation letters, email campaigns, social media posts, and a creative brief for the Smithsonian
+            National Museum of Asian Art's annual fund.
+          </p>
+          <div class="gift-meta">
+            <div class="gift-meta-row">
+              <span class="meta-label">Organization:</span>
+              <span class="meta-value">Smithsonian National Museum of Asian Art</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gift-card">
+          <div class="gift-top">
+            <span class="gift-amount">Solicitation</span>
+            <span class="gift-type-badge">Museum</span>
+          </div>
+          <h3 class="gift-title">&ldquo;Adopt-a-Painting&rdquo; Appeal &amp; Stewardship Mailing</h3>
+          <p class="gift-desc">
+            Helped create the McClung Museum's &ldquo;Adopt-a-Painting&rdquo; solicitation materials and carried out a
+            mailed donor stewardship campaign on behalf of the museum director.
+          </p>
+          <div class="gift-meta">
+            <div class="gift-meta-row">
+              <span class="meta-label">Organization:</span>
+              <span class="meta-value">McClung Museum of Natural History &amp; Culture</span>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -770,7 +631,8 @@
         <div class="section-tag">Academic Foundations</div>
         <h2 class="section-title">Education &amp; Credentials</h2>
         <p class="section-subtitle">
-          Rigorous academic training in philanthropic theory, museum studies, and anthropological research.
+          Graduate training in philanthropic studies, built on an undergraduate foundation in anthropology and museum
+          studies.
         </p>
       </div>
 
@@ -781,8 +643,9 @@
           <h3 class="edu-degree">Master of Arts in Philanthropic Studies</h3>
           <div class="edu-institution">Indiana University Indianapolis &bull; Lilly Family School of Philanthropy</div>
           <p class="edu-details">
-            Studying at the world's premier school dedicated exclusively to the study and practice of philanthropy.
-            Focus on theoretical aspects of giving, civil society, nonprofit ethics, and advancement methodologies.
+            The Lilly Family School was the first school dedicated solely to the study and teaching of philanthropy.
+            Coursework in giving, civil society, nonprofit ethics, and advancement practice. Research focus: ethics in
+            fundraising and donor stewardship (thesis in progress).
           </p>
           <div class="edu-footer">
             <span>Aug 2025 &ndash; Expected May 2027</span>
@@ -801,7 +664,7 @@
           </p>
           <div class="edu-footer">
             <span>Aug 2021 &ndash; Dec 2024</span>
-            <span class="edu-honors">Senior &bull; Chi Chapter Co-Founder</span>
+            <span class="edu-honors">B.A. Conferred</span>
           </div>
         </div>
       </div>
@@ -813,7 +676,7 @@
           <div class="cred-item">
             <div class="cred-code">ΔΦΛ</div>
             <div class="cred-name">Delta Phi Lambda Sorority, Inc.</div>
-            <div class="cred-org">VP Internal Affairs &bull; VP of Records</div>
+            <div class="cred-org">Philanthropy Chair &bull; VP Internal &bull; VP Records</div>
           </div>
 
           <div class="cred-item">
@@ -838,189 +701,128 @@
     </div>
   </section>
 
-  <!-- Section: Master's Thesis & Research Publication -->
-  <section class="thesis-section" id="thesis">
+  <!-- Section: Delta Phi Lambda Sorority, Inc. -->
+  <section class="sorority-section" id="leadership">
     <div class="container">
-      <div class="text-center">
-        <div class="section-tag">Graduate Scholarship &bull; Lilly Family School of Philanthropy</div>
-        <h2 class="section-title">Master's Thesis &amp; Research Publication</h2>
-        <p class="section-subtitle">
-          Empirical research and theoretical frameworks investigating donor ethics, intergenerational wealth transfer,
-          and relationship-driven stewardship.
-        </p>
-      </div>
+      <div class="section-tag">Collegiate Leadership</div>
+      <h2 class="section-title">Delta Phi Lambda Sorority, Inc.</h2>
+      <p class="section-subtitle">
+        Philanthropy chair and chapter officer at the University of Tennessee, Knoxville, 2021&ndash;2024.
+      </p>
 
-      <div class="thesis-card-main">
-        <div class="thesis-header-meta">
-          <div class="thesis-badge-pill">
-            <span>🎓 Master's Capstone &bull; IU Indianapolis</span>
-          </div>
-          <!-- STATUS INDICATOR: Change to "Published &bull; Peer-Reviewed" upon publication -->
-          <div class="thesis-status-tag">
-            <span>Expected Defense: Spring 2027 &bull; In Progress</span>
-          </div>
-        </div>
-
-        <!-- THESIS TITLE: Replace placeholder with exact approved thesis title -->
-        <h3 class="thesis-title-text">
-          [PLACEHOLDER TEXT. Real Thesis Pending] Ethical Frameworks in Intergenerational Wealth Transfer: Reimagining
-          Moves Management &amp; Planned Giving
-          Stewardship
-        </h3>
-
-        <div style="font-size: 0.92rem; color: var(--color-primary); font-weight: 600; margin-bottom: 1rem;">
-          Author: Clarissa Trent (they/them) &bull; Master of Arts in Philanthropic Studies Candidate
-        </div>
-
-        <div class="thesis-abstract-box">
-          <span class="thesis-abstract-label">✦ Executive Abstract &amp; Research Scope</span>
+      <div class="sorority-grid">
+        <div class="sorority-narrative">
           <p>
-            This thesis investigates the intersection of philanthropic ethics, intergenerational wealth succession, and
-            gift planning methodologies. Analyzing the transition from traditional transactional solicitations toward
-            values-aligned legacy covenants, the study examines how major gift officers navigate complex probate
-            dynamics, donor intent protection, and inclusive stewardship across diverse generational cohorts.
+            During my time at the University of Tennessee, Knoxville, I was actively involved with <strong>Delta Phi
+              Lambda Sorority, Inc.</strong>, an organization dedicated to women's empowerment, leadership development,
+            and Asian American advocacy.
+          </p>
+
+          <p>
+            I served as <strong>Philanthropy &amp; Fundraising Chair</strong> (Dec 2021 &ndash; Dec 2024),
+            <strong>Vice President of Internal</strong> (May 2023 &ndash; May 2024), and <strong>Vice President of
+              Records</strong> (May 2024 &ndash; Dec 2024).
+          </p>
+
+          <p>
+            As Vice President of Internal, I audited chapter records to build a portfolio of the chapter's achievements
+            and history, and presented it to the 23 active chapters and the national executive board. As Philanthropy
+            Chair, I planned fundraising events for the Bone Health and Osteoporosis Foundation.
+          </p>
+
+          <div class="virtues-pill-group">
+            <span class="virtue-pill">Loyalty</span>
+            <span class="virtue-pill">Honesty</span>
+            <span class="virtue-pill">Respect</span>
+            <span class="virtue-pill">Dedication</span>
+            <span class="virtue-pill">Integrity</span>
+            <span class="virtue-pill">Discipline</span>
+            <span class="virtue-pill">Academic Excellence</span>
+          </div>
+
+          <p>
+            This experience managing governance, membership engagement, and community philanthropy built the foundation
+            for my career in professional development and institutional advancement.
           </p>
         </div>
 
-        <div class="thesis-actions-bar">
-          <!-- LINK TO PUBLISHED THESIS PDF OR DOI URL -->
-          <!-- [UPDATE HERE]: Change href="thesis.pdf" to your actual PDF or journal URL -->
-          <a href="thesis.pdf" target="_blank" class="btn btn-primary" title="Download or read published thesis">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-              <polyline points="14 2 14 8 20 8"></polyline>
-              <line x1="16" y1="13" x2="8" y2="13"></line>
-              <line x1="16" y1="17" x2="8" y2="17"></line>
-            </svg>
-            <span>Read Published Thesis (PDF)</span>
-          </a>
+        <!-- Sorority Gallery -->
+        <div class="sorority-gallery">
 
-          <button type="button" class="btn btn-secondary js-open-thesis-modal" title="Quick View Abstract & Findings">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"></circle>
-              <line x1="12" y1="16" x2="12" y2="12"></line>
-              <line x1="12" y1="8" x2="12.01" y2="8"></line>
-            </svg>
-            <span>Quick View Abstract &amp; Findings</span>
-          </button>
+          <div class="gallery-card">
+            <img loading="lazy" decoding="async" src="Images/Delta Phi Lambda sister group picture.jpg" alt="Delta Phi Lambda chapter members at UT Knoxville">
+            <div class="gallery-caption">Chapter members &bull; University of Tennessee, Knoxville</div>
+          </div>
+
+          <div class="gallery-card">
+            <img loading="lazy" decoding="async" src="Images/Delta Phi Lambda group picture hand symbol.jpg"
+              alt="Delta Phi Lambda Group Picture Hand Symbol">
+            <div class="gallery-caption">Chapter members &bull; UT Knoxville</div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Section: Advancement Projects & Highlights -->
-  <section class="gifts-section" id="initiatives">
+  <!-- Section: Public Speaking, Advocacy & Storytelling (Center Feature) -->
+  <section class="speaking-section" id="speaking">
     <div class="container">
-      <div class="text-center gifts-header-wrapper">
-        <div class="section-tag">Key Initiatives</div>
-        <h2 class="section-title">Advancement Projects &amp; Fieldwork</h2>
+      <div class="text-center">
+        <div class="section-tag">Presentation</div>
+        <h2 class="section-title">Public Speaking</h2>
         <p class="section-subtitle">
-          Demonstrated impact in planned giving research, membership architecture, and national storytelling.
+          Presenting institutional work to national leadership, advisory boards, and campus audiences.
         </p>
-
-        <!-- Category Filters -->
-        <div class="filter-tabs">
-          <button class="filter-btn active" data-filter="all">All Projects <span class="filter-count">4</span></button>
-          <button class="filter-btn" data-filter="planned">Planned Giving <span class="filter-count">2</span></button>
-          <button class="filter-btn" data-filter="membership">Membership &amp; Appeals <span
-              class="filter-count">2</span></button>
-        </div>
       </div>
 
-      <div class="gifts-grid">
-        <!-- Project 1: Lyric Opera -->
-        <article class="gift-card" data-category="planned">
-          <div class="gift-top">
-            <span class="gift-amount">600+ Donors</span>
-            <span class="gift-type-badge">Tessitura CRM</span>
+      <div class="speaking-card-main">
+        <!-- Speaking Image Showcase -->
+        <div class="speaking-img-wrapper">
+          <img loading="lazy" decoding="async" src="Images/Public Speaking in Dress.jpg"
+            alt="Clarissa Trent delivering a formal convention presentation" class="speaking-img">
+          <div class="speaking-img-overlay">
+            <span class="speaking-tag-badge">Delta Phi Lambda National Convention</span>
+            <h4 class="speaking-caption-title">Presenting the chapter's record to the national executive board</h4>
           </div>
-          <h3 class="gift-title">Planned Giving Audit &amp; Probate Analytics</h3>
-          <p class="gift-desc">
-            Audited over 600 planned-giving members at the Lyric Opera of Chicago, investigating donor contribution
-            records for an open probate case and tracking giving behaviors of 100+ cultivation attendees.
-          </p>
-          <div class="gift-meta">
-            <div class="gift-meta-row">
-              <span class="meta-label">Organization:</span>
-              <span class="meta-value">Lyric Opera of Chicago</span>
-            </div>
-            <div class="gift-meta-row">
-              <span class="meta-label">Focus Area:</span>
-              <span class="meta-value">Planned Giving, Probate &amp; Event ROI</span>
-            </div>
-          </div>
-        </article>
+        </div>
 
-        <!-- Project 2: Outer Cape Health -->
-        <article class="gift-card" data-category="planned">
-          <div class="gift-top">
-            <span class="gift-amount">30 Households</span>
-            <span class="gift-type-badge">Planned Society</span>
-          </div>
-          <h3 class="gift-title">Planned Giving Society Launch &amp; Stewardship</h3>
-          <p class="gift-desc">
-            Stewarded a 30-donor portfolio for Outer Cape Health Services and restructured the event and marketing
-            materials for the newly founded planned giving legacy society.
+        <!-- Speaking Narrative & Leadership Pillars -->
+        <div class="speaking-content-panel">
+          <h3>Communicating Institutional Work</h3>
+          <p>
+            Advancement depends on presenting an organization's priorities clearly, whether to a national board, an
+            advisory committee, or a single donor. Clarissa's experience includes each of these settings.
           </p>
-          <div class="gift-meta">
-            <div class="gift-meta-row">
-              <span class="meta-label">Organization:</span>
-              <span class="meta-value">Outer Cape Health Services</span>
-            </div>
-            <div class="gift-meta-row">
-              <span class="meta-label">Focus Area:</span>
-              <span class="meta-value">Healthcare Donor Relations &amp; Society Marketing</span>
-            </div>
-          </div>
-        </article>
 
-        <!-- Project 3: Knox Pride Museum -->
-        <article class="gift-card" data-category="membership">
-          <div class="gift-top">
-            <span class="gift-amount">New Pipeline</span>
-            <span class="gift-type-badge">Membership</span>
-          </div>
-          <h3 class="gift-title">Museum Membership Program Architecture</h3>
-          <p class="gift-desc">
-            Designed the operational blueprint and benefit structure for Knox Pride's new museum membership program,
-            creating a repeatable pipeline for future leadership and major donors.
-          </p>
-          <div class="gift-meta">
-            <div class="gift-meta-row">
-              <span class="meta-label">Organization:</span>
-              <span class="meta-value">Knox Pride &bull; Pride Museum</span>
+          <div class="speaking-highlights">
+            <div class="speaking-highlight-item">
+              <div class="speaking-icon-box">I</div>
+              <div class="speaking-item-text">
+                <h4>National Convention Presentation</h4>
+                <p>Presented the chapter's portfolio of achievements and history to the 23 active chapters and the
+                  national executive board.</p>
+              </div>
             </div>
-            <div class="gift-meta-row">
-              <span class="meta-label">Focus Area:</span>
-              <span class="meta-value">Foundation Research &amp; Member Structure</span>
-            </div>
-          </div>
-        </article>
 
-        <!-- Project 4: Smithsonian Asian Art -->
-        <article class="gift-card" data-category="membership">
-          <div class="gift-top">
-            <span class="gift-amount">Multi-Channel</span>
-            <span class="gift-type-badge">Annual Fund</span>
-          </div>
-          <h3 class="gift-title">Annual Fund Campaigns &amp; Executive Briefings</h3>
-          <p class="gift-desc">
-            Drafted direct-mail solicitation letters, email appeals, and creative briefs for the Smithsonian National
-            Museum of Asian Art while conducting prospect research for executive donor meetings.
-          </p>
-          <div class="gift-meta">
-            <div class="gift-meta-row">
-              <span class="meta-label">Organization:</span>
-              <span class="meta-value">Smithsonian National Museum of Asian Art</span>
+            <div class="speaking-highlight-item">
+              <div class="speaking-icon-box">II</div>
+              <div class="speaking-item-text">
+                <h4>Leadership Briefing Materials</h4>
+                <p>Prepared prospect research and briefing materials for leadership meetings and donor events at the
+                  Smithsonian National Museum of Asian Art.</p>
+              </div>
             </div>
-            <div class="gift-meta-row">
-              <span class="meta-label">Focus Area:</span>
-              <span class="meta-value">Annual Fund Appeals &amp; Leadership Briefs</span>
+
+            <div class="speaking-highlight-item">
+              <div class="speaking-icon-box">III</div>
+              <div class="speaking-item-text">
+                <h4>Guest Lectures &amp; Programming</h4>
+                <p>As McClung Student Advisory Board Co-Chair, coordinated fundraisers, guest lectures, and
+                  professional development sessions.</p>
+              </div>
             </div>
           </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
@@ -1029,17 +831,17 @@
   <section class="contact-section" id="contact">
     <div class="container">
       <div class="text-center">
-        <div class="section-tag">Get in Touch</div>
-        <h2 class="section-title">Connect with Clarissa Trent</h2>
+        <div class="section-tag">Contact</div>
+        <h2 class="section-title">Correspondence</h2>
         <p class="section-subtitle">
-          Seeking opportunities in Major Gifts, Planned Giving, Membership Management, and Institutional Advancement.
+          Open to development, planned giving, and donor relations positions.
         </p>
       </div>
 
       <div class="contact-card-main">
         <div class="contact-info-panel">
           <div>
-            <h3>Let's Connect</h3>
+            <h3>Clarissa Trent</h3>
             <p>
               Available for development officer, planned giving, and advancement positions in Indianapolis, Chicago, and
               open to relocation.
@@ -1047,38 +849,27 @@
 
             <div class="contact-channels">
               <div class="channel-item">
-                <div class="channel-icon">✉️</div>
+                <div class="channel-icon">E</div>
                 <div>
-                  <div class="channel-label">Email Direct</div>
-                  <a href="mailto:clarissatrent@gmail.com" class="channel-val js-copy-text"
-                    data-copy="clarissatrent@gmail.com" title="Click to copy email">clarissatrent@gmail.com</a>
-                  <div style="font-size: 0.8rem; color: #a3b8b0; margin-top: 2px;">Academic: <a
-                      href="mailto:trentcl@iu.edu"
-                      style="color: #c59b27; text-decoration: underline;">trentcl@iu.edu</a></div>
+                  <div class="channel-label">Email</div>
+                  <a href="mailto:trentcl@iu.edu" class="channel-val js-copy-text"
+                    data-copy="trentcl@iu.edu" title="Click to copy email">trentcl@iu.edu</a>
                 </div>
               </div>
 
               <div class="channel-item">
-                <div class="channel-icon">📞</div>
+                <div class="channel-icon">in</div>
                 <div>
-                  <div class="channel-label">Phone</div>
-                  <a href="tel:8655857307" class="channel-val">(865) 585-7307</a>
-                </div>
-              </div>
-
-              <div class="channel-item">
-                <div class="channel-icon">💼</div>
-                <div>
-                  <div class="channel-label">LinkedIn Profile</div>
+                  <div class="channel-label">LinkedIn</div>
                   <a href="https://www.linkedin.com/in/clarissa-trent/" target="_blank"
                     class="channel-val">linkedin.com/in/clarissa-trent ↗</a>
                 </div>
               </div>
 
               <div class="channel-item">
-                <div class="channel-icon">📍</div>
+                <div class="channel-icon">L</div>
                 <div>
-                  <div class="channel-label">Location / Mobility</div>
+                  <div class="channel-label">Location</div>
                   <div class="channel-val">Indianapolis, IN &bull; Open to Relocation</div>
                 </div>
               </div>
@@ -1086,14 +877,14 @@
           </div>
 
           <div style="margin-top: 2rem; border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 1.5rem;">
-            <a href="ClarissaTrentResume.pdf" target="_blank" class="btn btn-gold" style="width: 100%;">
+            <a href="ClarissaTrentResume.pdf?v=2026-12-29" target="_blank" class="btn btn-gold" style="width: 100%;">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                 <polyline points="7 10 12 15 17 10"></polyline>
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
-              <span>Download Executive Resume (PDF)</span>
+              <span>Download Resume (PDF)</span>
             </a>
           </div>
         </div>
@@ -1149,177 +940,23 @@
     </div>
   </section>
 
-  <!-- Dedicated Resume Modal Window -->
+  <!-- Resume preview: page images made from ClarissaTrentResume.pdf -->
   <div class="resume-modal" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
     <div class="resume-modal-dialog">
       <div class="modal-header">
         <div class="modal-title-group">
-          <h3 id="resume-modal-title">Clarissa Trent &bull; Resume Preview</h3>
-          <p>M.A. Candidate, Lilly Family School of Philanthropy (they/them)</p>
+          <h3 id="resume-modal-title">Clarissa Trent &bull; Resume</h3>
         </div>
         <div class="modal-actions">
-          <a href="ClarissaTrentResume.pdf" download="ClarissaTrentResume.pdf" class="modal-btn-download">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            <span>Download PDF</span>
-          </a>
+          <a href="ClarissaTrentResume.pdf?v=2026-12-29" download="ClarissaTrentResume.pdf" class="modal-btn-download">Download PDF</a>
           <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Resume Window">&times;</button>
         </div>
       </div>
-
       <div class="modal-body">
-        <div class="resume-paper-view">
-          <div
-            style="border-bottom: 2px solid #153e35; padding-bottom: 12px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 8px;">
-            <div>
-              <h2 style="font-family: var(--font-serif); font-size: 22pt; color: #153e35; margin: 0; line-height: 1.1;">
-                Clarissa H. Trent <span
-                  style="font-size: 10pt; color: #64748b; font-weight: 500; font-family: var(--font-sans);">(they/them)</span>
-              </h2>
-              <div
-                style="font-size: 10pt; font-weight: 700; color: #c59b27; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 4px;">
-                Philanthropic Studies &bull; Institutional Advancement &bull; Planned Giving</div>
-            </div>
-            <div style="text-align: right; font-size: 8.5pt; color: #475569; line-height: 1.4;">
-              <div>trentcl@iu.edu &bull; (865) 585-7307</div>
-              <div>Indianapolis, IN &bull; Open to Relocation</div>
-              <div>linkedin.com/in/clarissa-trent</div>
-            </div>
-          </div>
-
-          <div style="margin-bottom: 14px;">
-            <div
-              style="font-family: var(--font-serif); font-size: 11pt; font-weight: 700; color: #153e35; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 2px; margin-bottom: 6px;">
-              Education</div>
-            <div style="display: flex; justify-content: space-between; font-size: 9pt; flex-wrap: wrap;">
-              <div><strong>Indiana University, Indianapolis &bull; Lilly Family School of
-                  Philanthropy</strong><br>Master of Arts in Philanthropic Studies</div>
-              <div style="color: #64748b;">Expected May 2027</div>
-            </div>
-            <div
-              style="display: flex; justify-content: space-between; font-size: 9pt; margin-top: 6px; flex-wrap: wrap;">
-              <div><strong>University of Tennessee, Knoxville</strong><br>Bachelor of Arts in Anthropology | Minor:
-                Museum &amp; Curatorial Studies</div>
-              <div style="color: #64748b;">Dec 2024</div>
-            </div>
-          </div>
-
-          <div style="margin-bottom: 14px;">
-            <div
-              style="font-family: var(--font-serif); font-size: 11pt; font-weight: 700; color: #153e35; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 2px; margin-bottom: 8px;">
-              Experience Highlights</div>
-            <ul style="margin: 0 0 0 16px; font-size: 8.5pt; color: #334155; line-height: 1.45;">
-              <li><strong>Lyric Opera of Chicago:</strong> Gift Planning Intern (Jun 2026 &ndash; Aug 2026). Researched
-                current Planned Givers &amp; Estates in CRM; conducted prospect research on IL-based donors; assisted
-                with open probate case.</li>
-              <li><strong>Outer Cape Health Services:</strong> Graduate Assistantship (Aug 2025 &ndash; May 2026).
-                Managed 30-donor portfolio; designed planned giving society structure &amp; event schedule; engaged
-                younger and lapsed donors.</li>
-              <li><strong>21st Mortgage Corporation:</strong> Financial Counselor (Jan 2025 &ndash; Jun 2025). Managed
-                200+ accounts, navigating complex financial solutions in compliance with local/federal laws.</li>
-              <li><strong>University of Tennessee:</strong> Student Assistant (German Dept) &amp; Office Assistant
-                (Housing Dept) (Feb 2024 &ndash; Dec 2024).</li>
-              <li><strong>Smithsonian National Museum of Asian Art:</strong> Advancement Intern (Jun 2024 &ndash; Aug
-                2024). Annual fund campaigns, prospect research, and donor cultivation correspondence.</li>
-              <li><strong>Emerson Collective Youth Collaborative, Smithsonian Institution:</strong> Affiliations Intern
-                (Jun 2023 &ndash; Aug 2023). Published adoption research series; national newsletter; donor stewardship.
-              </li>
-              <li><strong>McClung Museum of Natural History &amp; Culture:</strong> Development Intern (Jan 2023 &ndash;
-                May 2023). Donor audits, stewardship events, and mailed campaign execution.</li>
-              <li><strong>Delta Phi Lambda Sorority, Inc.:</strong> VP Records (2024), Philanthropy Chair
-                (2021&ndash;2024), VP Internal (2023&ndash;2024). Spearheaded Chi Chapter chartering.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div
-              style="font-family: var(--font-serif); font-size: 11pt; font-weight: 700; color: #153e35; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 2px; margin-bottom: 6px;">
-              Technical Skills &amp; CRMs</div>
-            <p style="font-size: 8.5pt; color: #334155; margin: 0; line-height: 1.45;">
-              <strong>Fundraising &amp; Database:</strong> Tessitura, PANDA, Donor Perfect, Bloomerang, iWave<br>
-              <strong>Digital &amp; Productivity:</strong> Microsoft Office Suite, Google Suite, Canva, WordPress,
-              Clipchamp
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Dedicated Thesis Modal Window (Abstract & Research Scope) -->
-  <div class="thesis-modal" id="thesis-modal" role="dialog" aria-modal="true" aria-labelledby="thesis-modal-title">
-    <div class="thesis-modal-dialog">
-      <div class="modal-header">
-        <div class="modal-title-group">
-          <h3 id="thesis-modal-title">Master's Thesis Abstract &amp; Research Scope</h3>
-          <p>Indiana University Lilly Family School of Philanthropy &bull; Clarissa Trent</p>
-        </div>
-        <div class="modal-actions">
-          <!-- [UPDATE HERE]: When thesis.pdf exists, this link opens the full text -->
-          <a href="thesis.pdf" target="_blank" class="modal-btn-download">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            <span>Open Thesis PDF</span>
-          </a>
-          <button class="modal-close-btn" id="thesis-modal-close-btn" aria-label="Close Thesis Window">&times;</button>
-        </div>
-      </div>
-
-      <div class="modal-body">
-        <div class="resume-paper-view">
-          <div style="border-bottom: 2px solid #153e35; padding-bottom: 12px; margin-bottom: 16px;">
-            <div
-              style="font-size: 8.5pt; font-weight: 700; color: #c59b27; text-transform: uppercase; letter-spacing: 0.8px;">
-              Indiana University &bull; Lilly Family School of Philanthropy</div>
-            <h2
-              style="font-family: var(--font-serif); font-size: 16pt; color: #153e35; margin: 4px 0 6px; line-height: 1.3;">
-              Ethical Frameworks in Intergenerational Wealth Transfer: Reimagining Moves Management &amp; Planned Giving
-              Stewardship
-            </h2>
-            <div style="font-size: 8.8pt; color: #64748b;">
-              Candidate: <strong>Clarissa Trent (they/them)</strong> &bull; Degree: Master of Arts in Philanthropic
-              Studies
-            </div>
-          </div>
-
-          <div style="margin-bottom: 14px;">
-            <div
-              style="font-family: var(--font-serif); font-size: 11pt; font-weight: 700; color: #153e35; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 2px; margin-bottom: 6px;">
-              Research Abstract
-            </div>
-            <p style="font-size: 9pt; color: #334155; line-height: 1.55; margin: 0 0 8px;">
-              As the multi-trillion-dollar intergenerational wealth transfer accelerates, institutional advancement
-              offices confront unprecedented ethical and operational transformations. This research explores how gift
-              officers and philanthropy leaders balance fiduciary obligations, donor intent protection, and family
-              governance while maintaining ethical integrity in planned gift solicitations.
-            </p>
-          </div>
-
-          <div style="margin-bottom: 12px;">
-            <div
-              style="font-family: var(--font-serif); font-size: 11pt; font-weight: 700; color: #153e35; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 2px; margin-bottom: 6px;">
-              Core Chapters &amp; Theoretical Inquiries
-            </div>
-            <ul style="margin: 0 0 0 16px; font-size: 8.8pt; color: #334155; line-height: 1.45;">
-              <li><strong>Chapter I: Foundations of Philanthropic Ethics</strong> &mdash; Historical evolution of donor
-                intent from common law to modern endowment bylaws.</li>
-              <li><strong>Chapter II: The Legal &amp; Probate Landscape</strong> &mdash; Operational case studies in
-                bequest enforcement, probate litigation, and testamentary trust administration.</li>
-              <li><strong>Chapter III: Moves Management for Next-Gen Benefactors</strong> &mdash; Adapting cultivation
-                cycles for millennial and Gen Z benefactors focused on trust and transparency.</li>
-              <li><strong>Chapter IV: Model Stewardship Matrix</strong> &mdash; An empirical framework for
-                values-aligned planned giving programs across higher education and healthcare.</li>
-            </ul>
-          </div>
-        </div>
+        <img loading="lazy" class="resume-page" src="Images/resume-page-1.webp?v=2026-12-29" width="1469" height="1901"
+          alt="Resume page 1. The same text is available in the PDF.">
+        <img loading="lazy" class="resume-page" src="Images/resume-page-2.webp?v=2026-12-29" width="1469" height="1901"
+          alt="Resume page 2. The same text is available in the PDF.">
       </div>
     </div>
   </div>
@@ -1341,9 +978,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <h4>Clarissa Trent <span
-              style="font-size: 0.9rem; font-family: var(--font-sans); color: rgba(255,255,255,0.6);">(they/them)</span>
-          </h4>
+          <h4>Clarissa Trent</h4>
           <p>
             M.A. Candidate, Lilly Family School of Philanthropy. Dedicated to thoughtful advancement, planned giving,
             and donor-centered stewardship.
@@ -1354,19 +989,17 @@
           <h5>Navigation</h5>
           <ul class="footer-links">
             <li><a href="#about">About</a></li>
-            <li><a href="#sorority">Delta Phi Lambda</a></li>
-            <li><a href="#speaking">Public Speaking</a></li>
             <li><a href="#experience">Experience</a></li>
+            <li><a href="#writing">Writing</a></li>
             <li><a href="#education">Education</a></li>
-            <li><a href="#initiatives">Advancement Projects</a></li>
+            <li><a href="#leadership">Leadership</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h5>Resume &amp; Connect</h5>
           <ul class="footer-links">
-            <li><a href="ClarissaTrentResume.pdf" target="_blank">Download Resume (PDF)</a></li>
-            <li><a href="#" class="js-open-resume js-preview-modal">Preview Resume On-Page</a></li>
+            <li><a href="ClarissaTrentResume.pdf?v=2026-12-29" target="_blank">Download Resume (PDF)</a></li>
             <li><a href="https://www.linkedin.com/in/clarissa-trent/" target="_blank">LinkedIn Profile ↗</a></li>
             <li><a href="#contact">Contact Clarissa</a></li>
           </ul>
@@ -1381,7 +1014,7 @@
   </footer>
 
   <!-- Main JavaScript File -->
-  <script src="script.js"></script>
+  <script src="script.js?v=2026-12-17a"></script>
 </body>
 
 </html>

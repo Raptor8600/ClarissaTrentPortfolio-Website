@@ -1410,6 +1410,19 @@ p {
   opacity: 1;
 }
 
+.gift-link {
+  display: inline-block;
+  margin-top: 0.85rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.gift-link:hover {
+  color: var(--color-accent);
+}
+
 .gift-top {
   display: flex;
   justify-content: space-between;
@@ -3182,3 +3195,171 @@ body {
   }
 }
 
+
+/* ==========================================================================
+   Refinements (Dec 2026): quieter, more formal finish on the same design.
+   Squarer corners, lighter shadows, no lift-on-hover, serif monograms
+   in place of emoji icons.
+   ========================================================================== */
+:root {
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --shadow-md: 0 6px 18px rgba(21, 62, 53, 0.06);
+  --shadow-lg: 0 12px 30px rgba(21, 62, 53, 0.09);
+  --shadow-gold: none;
+}
+
+.btn:hover,
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-gold:hover,
+.gallery-card:hover,
+.exp-card:hover,
+.gift-card:hover,
+.edu-card:hover,
+.metric-card:hover {
+  transform: none;
+}
+
+.btn {
+  letter-spacing: 0.4px;
+}
+
+.btn-primary {
+  box-shadow: none;
+}
+
+/* Hero: name as the headline */
+.hero-title {
+  font-size: 3.4rem;
+  letter-spacing: -0.5px;
+}
+
+.hero-title .title-italic {
+  display: inline-block;
+  font-size: 0.62em;
+  margin-top: 0.35rem;
+  letter-spacing: 0;
+}
+
+.hero-title .hero-pronouns-tag {
+  vertical-align: middle;
+  letter-spacing: 0;
+}
+
+.hero-roles {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: var(--color-primary-light);
+}
+
+.caption-badge {
+  border-radius: 2px;
+}
+
+.badge-val {
+  font-size: 1.08rem;
+}
+
+/* Rounded pills and chips become small squared labels */
+.exp-date-badge,
+.virtue-pill,
+.gift-type-badge,
+.edu-badge-type,
+.speaking-tag-badge {
+  border-radius: 2px;
+}
+
+.virtue-pill {
+  box-shadow: none;
+}
+
+.virtue-pill::before {
+  content: none;
+}
+
+/* Monograms where emoji icons used to be */
+.speaking-icon-box,
+.channel-icon {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid var(--color-accent);
+  color: var(--color-accent-hover);
+}
+
+.speaking-icon-box {
+  font-size: 0.78rem;
+}
+
+.channel-icon {
+  font-size: 0.95rem;
+  color: var(--color-accent);
+}
+
+.gallery-card:hover img,
+.hero-portrait-card:hover .hero-full-photo {
+  transform: none;
+}
+
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: clamp(2.3rem, 9vw, 2.9rem);
+  }
+}
+
+/* Resume preview pages */
+.resume-page {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-border);
+}
+
+.resume-page + .resume-page {
+  margin-top: 1rem;
+}
+
+/* Keep the header buttons on screen at narrow widths */
+.hero-actions button.btn {
+  line-height: inherit;
+}
+
+@media (max-width: 1100px) and (min-width: 769px) {
+  .nav-container {
+    gap: 1rem;
+  }
+
+  .nav-links {
+    gap: 0.95rem;
+  }
+
+  .logo-title {
+    max-width: 230px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .nav-link {
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    gap: 0.75rem;
+  }
+
+  .nav-container > nav:first-of-type {
+    display: contents;
+  }
+
+  .logo-wrapper {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+}

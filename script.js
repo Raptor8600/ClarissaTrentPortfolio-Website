@@ -233,7 +233,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const senderMessage = messageInput ? messageInput.value.trim() : '';
 
       // Target email address
-      const recipientEmail = 'clarissatrent@gmail.com';
+      const recipientEmail = 'trentcl@iu.edu';
       const emailSubject = encodeURIComponent(`Inquiry from ${senderName} (${senderOrg}) - ${senderRoleText}`);
       
       const emailBodyText = 
@@ -249,7 +249,7 @@ Contact Email: ${senderEmail}
 Opportunity Focus: ${senderRoleText}`;
 
       const emailBody = encodeURIComponent(emailBodyText);
-      const mailtoLink = `mailto:${recipientEmail}?cc=trentcl@iu.edu&subject=${emailSubject}&body=${emailBody}`;
+      const mailtoLink = `mailto:${recipientEmail}?subject=${emailSubject}&body=${emailBody}`;
 
       submitBtn.innerHTML = 'Opening Email App...';
       submitBtn.disabled = true;
@@ -265,7 +265,7 @@ Opportunity Focus: ${senderRoleText}`;
       showToast(`Opening your email client... Message details copied to clipboard!`);
 
       setTimeout(() => {
-        submitBtn.innerHTML = 'Inquiry Sent!';
+        submitBtn.innerHTML = 'Email draft opened';
         setTimeout(() => {
           submitBtn.innerHTML = originalText;
           submitBtn.disabled = false;
