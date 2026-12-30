@@ -358,6 +358,66 @@ Opportunity Focus: ${senderRoleText}`;
     });
   }, { passive: true });
 
+  // 10b. Quiet scroll interactions
+  const timeline = document.querySelector('.timeline');
+  const stillMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!stillMotion && 'IntersectionObserver' in window) {
+    // Anything already on screen at load is left alone, so nothing flashes
+    const settle = [...document.querySelectorAll(
+      '.section-title, .section-subtitle, .about-narrative, .moves-box, .exp-card, .gift-card, ' +
+      '.edu-card, .credentials-box, .sorority-narrative, .gallery-card, .speaking-card-main, .contact-card-main'
+    )].filter(el => el.getBoundingClientRect().top > window.innerHeight);
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+
+    settle.forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+    document.documentElement.classList.add('motion');
+
+    // Anything jumped over (menu links, End key) is simply shown
+    window.addEventListener('scrollend', () => {
+      settle.forEach(el => {
+        if (el.getBoundingClientRect().bottom < 0) el.classList.add('in');
+      });
+    });
+  }
+
+  // The career line fills to the point being read
+  if (timeline) {
+    const items = [...timeline.querySelectorAll('.timeline-item')];
+    let queued = false;
+
+    const drawTimeline = () => {
+      queued = false;
+      const readingLine = window.innerHeight * 0.6;
+      const box = timeline.getBoundingClientRect();
+      const progress = Math.min(1, Math.max(0, (readingLine - box.top - 15) / (box.height - 35)));
+      timeline.style.setProperty('--progress', progress.toFixed(4));
+      items.forEach(item => {
+        item.classList.toggle('reached', item.getBoundingClientRect().top + 14 <= readingLine);
+      });
+    };
+    const queueDraw = () => {
+      if (!queued) {
+        queued = true;
+        requestAnimationFrame(drawTimeline);
+      }
+    };
+    window.addEventListener('scroll', queueDraw, { passive: true });
+    window.addEventListener('resize', queueDraw);
+    drawTimeline();
+  }
+
   // 11. Mobile / High-DPI Safety Fallback (OnePlus 15 & Modern Android fix)
   setTimeout(() => {
     window.dispatchEvent(new Event('scroll'));
