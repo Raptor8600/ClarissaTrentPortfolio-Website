@@ -36,7 +36,7 @@ Designed specifically for roles in **Major Gifts, Planned Giving, Membership Man
 
 ## 🌸 Delta Phi Lambda Sorority, Inc. (UT Knoxville)
 - Philanthropy & Fundraising Chair (Dec 2021 – Dec 2024), VP of Internal (May 2023 – May 2024), VP of Records (May 2024 – Dec 2024).
-- Shown in the Leadership section with the convention presentation photo.
+- Shown in the Leadership section. The Public Speaking photo is from Lyric Opera of Chicago (summer project presentation), not the sorority convention.
 - Presented the chapter's portfolio of achievements and history to the 23 active chapters and the national executive board.
 
 ---
